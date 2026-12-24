@@ -1,0 +1,19 @@
+{
+  "mapa": { "archivo": "AGENTS.md", "maximo": 100, "docs": "docs" },
+  "capas": {
+    "carpeta": "src",
+    "puede": {
+      "routes": ["services", "shared"],
+      "services": ["data", "shared"],
+      "data": ["shared"],
+      "shared": []
+    },
+    "exclusivo": { "node:sqlite": "data" },
+    "arreglo": {
+      "routes>data": "Una ruta no toca la base. Mueve la consulta a src/data/<tema>.ts, llámala desde src/services/<tema>.ts e importa el servicio aquí.",
+      "services>routes": "Un servicio no conoce HTTP. Recibe el dato como parámetro o mueve la función compartida a src/shared.",
+      "data>services": "data no decide reglas. Calcula el valor en el servicio y pásalo como parámetro."
+    }
+  },
+  "migraciones": ["migrations"]
+}

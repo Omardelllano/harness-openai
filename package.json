@@ -1,0 +1,10 @@
+{
+  "name": "harness-openai",
+  "version": "1.0.0",
+  "description": "Plantilla no oficial de harness para agentes de código: mapa, capas y candado de migraciones",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "check": "node tools/check.mjs", "test": "node --test tools/check.test.mjs" }
+}

@@ -1,0 +1,9 @@
+{
+  "mapa": { "archivo": "AGENTS.md", "maximo": 100, "docs": "docs" },
+  "capas": {
+    "carpeta": "src",
+    "puede": { "routes": ["services", "shared"], "services": ["data", "shared"], "data": ["shared"], "shared": [] },
+    "exclusivo": { "node:sqlite": "data" }
+  },
+  "migraciones": []
+}
